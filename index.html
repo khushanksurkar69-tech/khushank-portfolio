@@ -1627,7 +1627,10 @@ async function callZara(userMsg){
     setTimeout(hideLoader, 5000);
   });
 })();
-
+// ── Use new KS logo in loader ──
+document.querySelectorAll('.loader-logo').forEach(function(img){
+  img.src = '/ks-logo.webp';
+});
 </script>
 </body>
 </html>
